@@ -10,6 +10,14 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+men_stepped_on_the_moon=int(input())
+
+print(men_stepped_on_the_moon)
+
 ## Output
 
+<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/f499a6fb-b98a-43ce-b9e7-5e0b4d78fecd" />
+
 ## Result
+
+Successfully wrote a Python program to read a string from the user and then print it.
